@@ -5,10 +5,10 @@ keeps account data on your device. No activation key is required.
 
 ## Windows
 
-[Download EncodraSolver-Portable-x86_64.exe](https://github.com/samperez10/encodra-solver/releases/latest/download/EncodraSolver-Portable-x86_64.exe)
+[Download Encodra Solver for Windows (portable x86_64 EXE)](https://github.com/samperez10/encodra-solver/releases/latest/download/EncodraSolver-Portable-x86_64.exe)
 
-The portable executable contains the required Python runtime and dependencies.
-Run it directly; its private data folder is created beside the executable.
+It is a single portable executable and does not install application source. The
+link always downloads the latest published version.
 
 ## Ubuntu, Alpine, Orange Pi and Termux
 
